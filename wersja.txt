@@ -1,0 +1,24 @@
+P/pD0kj/DZfxYIOj5DgGhzB31eIv+4HsS2lccX3j8gkPqfIWg6Z83eDwItrIFY0wIORZmXfpkf3KC7E6mm740yGbG1QfqedLrlt5cg9dwVZJpDYKS7PGlZsu8lJKJ7Lq0v9kyR7VJONv6hoR4r/dxAaN2a3V2r07j/gSb7mAKdM7SOFe1+Sf50V5hwcGnGTMHFp4zK44BdcjOkgNbcG9YPylsnG6J9cY6KdAMiGJpuwRikjD/xMqBgmxqdkQO4SiLquygPKIDbMEbb3z7sSHYQ7f7ZLd7juN+EvXfyEtXM8AIPUWH0H+dgsOulPTaNuiqKrEmzV4BSlyCMEmqye1YL3Sq97Dc8M+ZSNWac2Dobg+Ksge6OSUAMeTpJTUOJ1ymFG0TDt1rKCwPMrc2sZr/2S0LtjqC/Zfhpuk3OZWjK2oeu8xCC3eMXbXmKecnPkFRMvpOtdyR8QSt6RyBJzXu+o8fGmdQ6YFH2SB3s12uYUI5PHlGnfu6QUlGmg4UzAl
+{
+ "nr": 66,
+ "v": "0.66",
+ "co": "Owcy można nadać nowe imię (ołówek przy imieniu w menu). Uwaga, jest wybredna!",
+ "latki": {
+  "65": {
+   "android": {
+    "u": [
+     "https://raw.githubusercontent.com/KaristonVeluraz/Owce-wydania/main/66/latka_android.pck"
+    ],
+    "b": 485344,
+    "sha": "b6fd33e1ccf06d2664e298c6405754538b07186718b249a9ea5a4b184b01fee9"
+   },
+   "windows": {
+    "u": [
+     "https://raw.githubusercontent.com/KaristonVeluraz/Owce-wydania/main/66/latka_windows.pck"
+    ],
+    "b": 485344,
+    "sha": "b6fd33e1ccf06d2664e298c6405754538b07186718b249a9ea5a4b184b01fee9"
+   }
+  }
+ }
+}
