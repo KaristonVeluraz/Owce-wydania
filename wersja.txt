@@ -1,23 +1,23 @@
-P/pD0kj/DZfxYIOj5DgGhzB31eIv+4HsS2lccX3j8gkPqfIWg6Z83eDwItrIFY0wIORZmXfpkf3KC7E6mm740yGbG1QfqedLrlt5cg9dwVZJpDYKS7PGlZsu8lJKJ7Lq0v9kyR7VJONv6hoR4r/dxAaN2a3V2r07j/gSb7mAKdM7SOFe1+Sf50V5hwcGnGTMHFp4zK44BdcjOkgNbcG9YPylsnG6J9cY6KdAMiGJpuwRikjD/xMqBgmxqdkQO4SiLquygPKIDbMEbb3z7sSHYQ7f7ZLd7juN+EvXfyEtXM8AIPUWH0H+dgsOulPTaNuiqKrEmzV4BSlyCMEmqye1YL3Sq97Dc8M+ZSNWac2Dobg+Ksge6OSUAMeTpJTUOJ1ymFG0TDt1rKCwPMrc2sZr/2S0LtjqC/Zfhpuk3OZWjK2oeu8xCC3eMXbXmKecnPkFRMvpOtdyR8QSt6RyBJzXu+o8fGmdQ6YFH2SB3s12uYUI5PHlGnfu6QUlGmg4UzAl
+xRhjWk/+QP6WpwzhKCBdaATxiGt9L8aPMa040hNmtPOW0uvV2l4WQAoTf99V6yaoRGmlSMcyOGLzdMQr56vP81Z9pux7yEu9eC0zWvvCX/plvBx85Yu3LQsGdlnK/79d/fIZiAzvXrfwmQKJjWxp1z7MmQUoY7FOqWQpB4XMi38Cmdw9+BX9nNyr6JZKO+DJzIg2/ag2K5wbcZsPA4DzKqHF2bhxWc0QTyUwnOEQW3zUHJoiUEHD2bNcH0tMOye9MymJaa/w46W2Qb0kHbDGPQPMsV3fAj1hadQENoUJgcZNvcbHTNDoOx5T4oKuSS1SfY73i/sHkWQSrR3wTExQxZpOr62w58dsI3mNdkwIzS5FYvq1POd3XYnkTBMHW/B+CtBpla3VRAgI5wgO+mG8csWf57FKZGFH6Vrdb6KFGptwTMIcy7YxvzNX3caYkMuQrykv4EALXrR/RPMpp/Z+4oKwh0oGHhr+9PCA8Td6XpI9kNgQZqJP+7VghcvrDRiT
 {
- "nr": 66,
- "v": "0.66",
- "co": "Owcy można nadać nowe imię (ołówek przy imieniu w menu). Uwaga, jest wybredna!",
+ "nr": 67,
+ "v": "0.67",
+ "co": "Naprawiony przycisk ponownego uruchomienia na komputerze.",
  "latki": {
   "65": {
    "android": {
     "u": [
-     "https://raw.githubusercontent.com/KaristonVeluraz/Owce-wydania/main/66/latka_android.pck"
+     "https://raw.githubusercontent.com/KaristonVeluraz/Owce-wydania/main/67/latka_android.pck"
     ],
-    "b": 485344,
-    "sha": "b6fd33e1ccf06d2664e298c6405754538b07186718b249a9ea5a4b184b01fee9"
+    "b": 492608,
+    "sha": "4a28e82131c17432f690df397b40cf0921c2512827ec7765d914ee63fedaa6e9"
    },
    "windows": {
     "u": [
-     "https://raw.githubusercontent.com/KaristonVeluraz/Owce-wydania/main/66/latka_windows.pck"
+     "https://raw.githubusercontent.com/KaristonVeluraz/Owce-wydania/main/67/latka_windows.pck"
     ],
-    "b": 485344,
-    "sha": "b6fd33e1ccf06d2664e298c6405754538b07186718b249a9ea5a4b184b01fee9"
+    "b": 492608,
+    "sha": "4a28e82131c17432f690df397b40cf0921c2512827ec7765d914ee63fedaa6e9"
    }
   }
  }
