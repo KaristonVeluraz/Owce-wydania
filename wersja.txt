@@ -1,23 +1,23 @@
-v612LYmXaBp5FXFj2FsJ00mWtVfhPf3dW5He1PZwUYmP2EDqh6IiAFbSmuuRPjwNfQHOp9nBAT3ihnNOPe2HxXXvMY+V0OIIxLMdzD1V1PNW1CFyuSNEuT5OzkC5L2dm4aOlHIqhlvGS3cHCVb8P+U/dK+KhSVL81FvN9vobVRgj1I50RvTLqkvTekNjzBja2D0KAaNuL3WUTSa9P1ZkeVdfrjYN4Y3TxXfQ3JWc49S592xcsYoPcEKeZ6fTqI1GTDL1DNpvBNzu6IfHZoLij/GGtCAW/ppfC+TnfanwodYLhr2pa8snZ32wCMSEzoX1gLTbMw5mMuaANW7WxsiX4OL7j44owlmC1gxVJhU/3gqdczAk2ybOcB+H02s+XIvEe/3DL84BuZLWAFT2y0yGhuLjWecZ6wXwBCjuqzSZkqH5oWDXIwKk76gtY17VYZ4ocCQXgtMTxAYKRsySOsYOfAeRKh5AYEh7kjNu3RgAB+saeVUi4JWJLy8H/XwZcX4g
+o9ppcsS/ahuhokg84+gUsmN9DXWP346aJ6T4dZA/6a73+l97hKX6hhFHzx9eWeMkzNd94xR8YNxwLSEThqNHGrE5fihQ/ZxcBl9eEqzr2/CHL308PWur42K+fq7FlQauBL80SbrvdJb7B9TE3W13NCBtdM7zeuRbylXYbN+oZEZ3y2RJ+vagexdIZ3e1a4qZeTi9iBH8/fCMr+3/LQSrJ9GyTCJbeFNU4WMrUiKS7rACOytqG/k32bKx8EDvS9ODgQSSqxhd1vGopAGUlNiKnJiUuJxwKniiKviAvKJxBcMHhh3K1xaWbdSIv6Awq06v/s6JOQNZDigXWZFAMTeICoEx1jQhPCMd3Ay7FebfaRDhlrpw9+aVWaV064TgsHc7wgYtfW3j4RL8PCBLE4S2HmD6Afup8eddd8JIrWYDVEkuEpmhNDPkLqTMPPGB8z4BW8RW+qj7hLmfFA7qleBXMiW9aVnHPFgGsf3mqfWTNJRJMlEH32j365OiWXSKDhor
 {
- "nr": 69,
- "v": "0.69",
- "co": "Wspólna gra na odległość: pokój na kod i lista znajomych. Potrzebne logowanie przez Google.",
+ "nr": 70,
+ "v": "0.70",
+ "co": "Zaproszenia przez link: znajomy dotyka owcy i od razu wchodzi do pokoju albo na listę znajomych.",
  "latki": {
   "65": {
    "android": {
     "u": [
-     "https://raw.githubusercontent.com/KaristonVeluraz/Owce-wydania/main/69/latka_android.pck"
+     "https://raw.githubusercontent.com/KaristonVeluraz/Owce-wydania/main/70/latka_android.pck"
     ],
-    "b": 604800,
-    "sha": "b8bfa0209cce4d2891325433c53cf45d13007d5b1171b584faf6857e8fb7e673"
+    "b": 613440,
+    "sha": "ef2d08c7b6b03a34e2bac7b7e07be5900fee398983206b511ab896451632d884"
    },
    "windows": {
     "u": [
-     "https://raw.githubusercontent.com/KaristonVeluraz/Owce-wydania/main/69/latka_windows.pck"
+     "https://raw.githubusercontent.com/KaristonVeluraz/Owce-wydania/main/70/latka_windows.pck"
     ],
-    "b": 604800,
-    "sha": "b8bfa0209cce4d2891325433c53cf45d13007d5b1171b584faf6857e8fb7e673"
+    "b": 613440,
+    "sha": "ef2d08c7b6b03a34e2bac7b7e07be5900fee398983206b511ab896451632d884"
    }
   }
  }

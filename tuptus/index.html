@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tuptuś tupie nóżką. Lepiej się pospiesz!</title><meta name="robots" content="noindex"><meta name="description" content="Sheeping World Racer: dotknij owcy i biegnij.">
+<meta property="og:title" content="Tuptuś tupie nóżką. Lepiej się pospiesz!"><meta property="og:description" content="Dotknij i biegnij. Sheeping World Racer"><meta property="og:image" content="https://karistonveluraz.github.io/Owce-wydania/tuptus/podglad.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#8fc7dd">
+<link rel="icon" href="../ikona.png">
+<style>
+*{box-sizing:border-box}html{height:100%}
+body{margin:0;min-height:100%;color:#1f160f;font:18px/1.45 "Noto Sans",system-ui,sans-serif;background:radial-gradient(ellipse 130% 46% at 50% 100%,#5e9a3a 0 99.6%,transparent 100%) #8fc7dd;background-attachment:fixed}
+main{min-height:100vh;min-height:100svh;max-width:560px;margin:auto;padding:22px 18px 26px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px}
+h1{margin:0;font-size:clamp(26px,7.4vw,40px);line-height:1.12;font-weight:900;text-wrap:balance}h1 b{display:block;font-size:1.55em;line-height:1}
+.o{display:block;width:min(84vw,430px,56svh);transition:transform .15s;border-radius:40px}.o img{width:100%;height:auto;display:block;filter:drop-shadow(0 10px 8px rgba(31,22,15,.28))}
+a.o:active{transform:scale(.95)}
+@media(prefers-reduced-motion:no-preference){a.o img{animation:h 2.6s ease-in-out infinite}@keyframes h{0%,60%,100%{transform:none}70%{transform:translateY(-16px) rotate(-1.5deg)}80%{transform:none}87%{transform:translateY(-7px)}94%{transform:none}}}
+.b{display:block;width:100%;max-width:420px;text-decoration:none;font-family:inherit;font-weight:900;font-size:21px;line-height:1.2;color:#fff6dc;background:#c9301f;padding:18px;border-radius:16px;border:3px solid #fff6dc;cursor:pointer}
+.b:focus-visible,.o:focus-visible{outline:4px solid #1f160f;outline-offset:3px}
+.m{background:#1f160f;color:#fff6dc;border-radius:16px;padding:13px 18px;max-width:420px;width:100%;font-size:16px}.m p{margin:0}summary{cursor:pointer;font-weight:700}details[open] summary{margin-bottom:8px}.m p+p{margin-top:8px}
+.m ol{text-align:left;margin:8px 0;padding-left:24px}
+.d{display:flex;gap:10px}.b.s{font-size:17px;padding:13px 6px;background:#2f6f8f}
+.kod{font-size:27px;font-weight:900;letter-spacing:.12em;color:#f2b93b;background:none;border:0;font-family:inherit;cursor:pointer;padding:2px 8px}
+[hidden]{display:none!important}
+</style></head><body><main>
+<h1><b id="im">Tuptuś</b> tupie nóżką. Lepiej się pospiesz!</h1>
+<a class="o" id="o"><img src="owca.webp" width="512" height="512" alt="Tuptuś, owca z gry Sheeping World Racer"></a>
+<a class="b" id="b" hidden>BIEGNIJ!</a>
+<details class="m"><summary>Gra się nie otwiera?</summary><p id="r">Gra działa na Androidzie i Windowsie. Otwórz ten link na takim urządzeniu.</p><p id="kk" hidden>Kod: <button class="kod" id="k" type="button" title="Skopiuj kod"></button></p></details>
+<div class="m" id="nm" hidden><p><b>Nie masz jeszcze gry?</b> Pobierz ją (ok. 400 MB), zainstaluj i dotknij owcy jeszcze raz.</p><p class="d"><a class="b s" href="https://github.com/KaristonVeluraz/Owce-wydania/releases/latest/download/SheepingWorldRacer.apk">ANDROID</a><a class="b s" href="https://github.com/KaristonVeluraz/Owce-wydania/releases/latest/download/SheepingWorldRacer-Windows.zip">WINDOWS</a></p><p><b>Android zapyta o zgodę na „nieznane źródła”.</b> To normalne, bo gra nie jest jeszcze w sklepie:</p><ol><li>Otwórz pobrany plik.</li><li>Dotknij <b>Ustawienia</b> i włącz <b>Zezwalaj z tego źródła</b>.</li><li>Cofnij się i dotknij <b>Zainstaluj</b>.</li></ol><p>Potem możesz tę zgodę znów wyłączyć. Na Windowsie rozpakuj cały plik i uruchom „Sheeping World Racer”.</p></div>
+</main><script>
+(function(){
+var q=new URLSearchParams(location.search),z=(q.get('z')||'').toUpperCase(),p=(q.get('p')||'').toUpperCase(),i=q.get('i')||'',$=function(x){return document.getElementById(x)};
+if(/^[A-Za-zÀ-ž' -]{2,14}$/.test(i))$('im').textContent=i;
+var t=/^[A-Z0-9]{6}$/.test(z)?'z':/^[A-Z0-9]{5}$/.test(p)?'p':'',k=t==='z'?z:p,ua=navigator.userAgent,and=/Android/i.test(ua),win=/Windows/i.test(ua),d=t?t+'?k='+k:'g';
+if(t==='p'){$('kk').hidden=false;$('k').textContent=k;$('k').onclick=function(){if(navigator.clipboard)navigator.clipboard.writeText(k).then(function(){$('k').textContent='SKOPIOWANO'},function(){})}}
+if(and||win){$('o').href=$('b').href=and?'intent://'+d+'#Intent;scheme=pl.owczyped.prototyp;package=pl.owczyped.prototyp;end':'pl.owczyped.prototyp://'+d;$('b').hidden=false;
+$('b').textContent=t==='p'?'WCHODZĘ DO POKOJU':t==='z'?'DODAJ DO ZNAJOMYCH':'BIEGNIJ!';
+$('r').textContent=and?'Messenger czasem blokuje otwieranie gier. Dotknij trzech kropek u góry i wybierz otwarcie w przeglądarce, a potem dotknij owcy.':'Włącz grę raz ręcznie, w wersji co najmniej 0.70, a potem kliknij owcę jeszcze raz. Przeglądarka może zapytać o zgodę na otwarcie gry.'}
+})();
+</script></body></html>
