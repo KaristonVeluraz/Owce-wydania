@@ -1,23 +1,23 @@
-Qyuj+pUma1B2JWEGj+gt2fZ0NjDJkhpH06s8yqaLV/ErcbWCq7Oc88HcJ9FI7K7IwOhWXOvgByRp8aRKuhGr9Dxf7d46PTLsKSFPzcP8J7doFaXsiwXPoIqIiZTsYVkWM1gJosAHKZY9hPjD9JDcHrCajwpJSVeLppShOSDpxHqiytRU8g9MRcpUHv5v8+Wq73qsJ9BD8FicBUzHCwvh2Vk9WGpICsaL1P7orUTZ5rhHDICzLvV8QAhPxs5fhYzvxpwXSw+OcF3cnXGUvmBP5uzW+5ZtWcUYwIhAw1PpEjW+H5X3ngpwZ3yeWS8bPlkKbaT+8BIuA2Pe9WVWOwVN4NNLutYnlR72ikER/+TvWP9irFFfQHaKKIqGPdb9iDnw+3czjgFrZ22IDuvxg8zzGOzwwgwycK/d60O3caBY/ttwlqd0A9ofgpA5E6K9ijfFOZn+RQlNHYG3FiYdX/G2VXPQ706QkfMgEJ4Npg0uBipgctQbMkAU4FjgCVr/Gnbn
+v612LYmXaBp5FXFj2FsJ00mWtVfhPf3dW5He1PZwUYmP2EDqh6IiAFbSmuuRPjwNfQHOp9nBAT3ihnNOPe2HxXXvMY+V0OIIxLMdzD1V1PNW1CFyuSNEuT5OzkC5L2dm4aOlHIqhlvGS3cHCVb8P+U/dK+KhSVL81FvN9vobVRgj1I50RvTLqkvTekNjzBja2D0KAaNuL3WUTSa9P1ZkeVdfrjYN4Y3TxXfQ3JWc49S592xcsYoPcEKeZ6fTqI1GTDL1DNpvBNzu6IfHZoLij/GGtCAW/ppfC+TnfanwodYLhr2pa8snZ32wCMSEzoX1gLTbMw5mMuaANW7WxsiX4OL7j44owlmC1gxVJhU/3gqdczAk2ybOcB+H02s+XIvEe/3DL84BuZLWAFT2y0yGhuLjWecZ6wXwBCjuqzSZkqH5oWDXIwKk76gtY17VYZ4ocCQXgtMTxAYKRsySOsYOfAeRKh5AYEh7kjNu3RgAB+saeVUi4JWJLy8H/XwZcX4g
 {
- "nr": 68,
- "v": "0.68",
- "co": "Ruchome przeszkody znów zatrzymują owce, a przycisk wstecz na telefonie działa w menu i w biegu.",
+ "nr": 69,
+ "v": "0.69",
+ "co": "Wspólna gra na odległość: pokój na kod i lista znajomych. Potrzebne logowanie przez Google.",
  "latki": {
   "65": {
    "android": {
     "u": [
-     "https://raw.githubusercontent.com/KaristonVeluraz/Owce-wydania/main/68/latka_android.pck"
+     "https://raw.githubusercontent.com/KaristonVeluraz/Owce-wydania/main/69/latka_android.pck"
     ],
-    "b": 579616,
-    "sha": "411a7fb51881240affb230768aefe1ca30fe3aaf7e17684c350f2436b1bf4217"
+    "b": 604800,
+    "sha": "b8bfa0209cce4d2891325433c53cf45d13007d5b1171b584faf6857e8fb7e673"
    },
    "windows": {
     "u": [
-     "https://raw.githubusercontent.com/KaristonVeluraz/Owce-wydania/main/68/latka_windows.pck"
+     "https://raw.githubusercontent.com/KaristonVeluraz/Owce-wydania/main/69/latka_windows.pck"
     ],
-    "b": 579616,
-    "sha": "411a7fb51881240affb230768aefe1ca30fe3aaf7e17684c350f2436b1bf4217"
+    "b": 604800,
+    "sha": "b8bfa0209cce4d2891325433c53cf45d13007d5b1171b584faf6857e8fb7e673"
    }
   }
  }
