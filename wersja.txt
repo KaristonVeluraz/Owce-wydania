@@ -1,23 +1,39 @@
-o9ppcsS/ahuhokg84+gUsmN9DXWP346aJ6T4dZA/6a73+l97hKX6hhFHzx9eWeMkzNd94xR8YNxwLSEThqNHGrE5fihQ/ZxcBl9eEqzr2/CHL308PWur42K+fq7FlQauBL80SbrvdJb7B9TE3W13NCBtdM7zeuRbylXYbN+oZEZ3y2RJ+vagexdIZ3e1a4qZeTi9iBH8/fCMr+3/LQSrJ9GyTCJbeFNU4WMrUiKS7rACOytqG/k32bKx8EDvS9ODgQSSqxhd1vGopAGUlNiKnJiUuJxwKniiKviAvKJxBcMHhh3K1xaWbdSIv6Awq06v/s6JOQNZDigXWZFAMTeICoEx1jQhPCMd3Ay7FebfaRDhlrpw9+aVWaV064TgsHc7wgYtfW3j4RL8PCBLE4S2HmD6Afup8eddd8JIrWYDVEkuEpmhNDPkLqTMPPGB8z4BW8RW+qj7hLmfFA7qleBXMiW9aVnHPFgGsf3mqfWTNJRJMlEH32j365OiWXSKDhor
+l0wFqiZnvHhy+oo7k/f62eTobDTYwaBypa9YoBsX7FG+D5WB0udmMRvT6hju6KpE1wcTzDjzQFBP9F5HcUpIGMsKunn65JKLWOZ+qXWehBTUQJriC1JWRsICGB8lw492PCU5Kr4t8Y3Hn2FBmR4iNVyGsgnKONBbqbv/F737Q/ktwBaCwBWcDQU5jDR8bfm6/boE3dl4KMH1XcS6FWah1RScPoVHaWzAkBSydlG5m3mLfF6ZvkVtJqnTmZDwR5FzbSvinGVelshd/TCbgzIhPIrGKsgmNq/ffcEw4d35sDSjKyXR5hq7bMoxmkq+BdINKkwrYWzkJWRH9tUh3hKYaHwWcwdfNJnv9ikc04D62PRPizMfPDqWFhRRNnrGMsSWOSgwnMFl04g3k2cmKSOx9LSASZhPScTPpwxoCyUZsL0cct2zqVN7ygEHkJrxxk0Bl/SlcH1shdYYkg2iPfabgT5SEu9qKmWRbAdETiJ8XGJT2vydaPr1TP3XA7EBHtud
 {
- "nr": 70,
- "v": "0.70",
- "co": "Zaproszenia przez link: znajomy dotyka owcy i od razu wchodzi do pokoju albo na listę znajomych.",
+ "nr": 71,
+ "v": "0.71",
+ "co": "Strój na pogodę z podpowiedzią i nagrodą (w burzy bez lampek!) oraz główna owca wybierana gwiazdką.",
  "latki": {
   "65": {
    "android": {
     "u": [
-     "https://raw.githubusercontent.com/KaristonVeluraz/Owce-wydania/main/70/latka_android.pck"
+     "https://raw.githubusercontent.com/KaristonVeluraz/Owce-wydania/main/71/65/latka_android.pck"
     ],
-    "b": 613440,
-    "sha": "ef2d08c7b6b03a34e2bac7b7e07be5900fee398983206b511ab896451632d884"
+    "b": 632704,
+    "sha": "98cea346eb6776329efa007ea69a09ccacb266173e42e593b7dd3403cf871ee4"
    },
    "windows": {
     "u": [
-     "https://raw.githubusercontent.com/KaristonVeluraz/Owce-wydania/main/70/latka_windows.pck"
+     "https://raw.githubusercontent.com/KaristonVeluraz/Owce-wydania/main/71/65/latka_windows.pck"
     ],
-    "b": 613440,
-    "sha": "ef2d08c7b6b03a34e2bac7b7e07be5900fee398983206b511ab896451632d884"
+    "b": 632704,
+    "sha": "98cea346eb6776329efa007ea69a09ccacb266173e42e593b7dd3403cf871ee4"
+   }
+  },
+  "70": {
+   "android": {
+    "u": [
+     "https://raw.githubusercontent.com/KaristonVeluraz/Owce-wydania/main/71/70/latka_android.pck"
+    ],
+    "b": 427072,
+    "sha": "30c138c8c32d0bd31fcc4e11eafb1444f5d58f248a1271ce47d3b1baf39aa803"
+   },
+   "windows": {
+    "u": [
+     "https://raw.githubusercontent.com/KaristonVeluraz/Owce-wydania/main/71/70/latka_windows.pck"
+    ],
+    "b": 427072,
+    "sha": "30c138c8c32d0bd31fcc4e11eafb1444f5d58f248a1271ce47d3b1baf39aa803"
    }
   }
  }
