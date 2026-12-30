@@ -1,23 +1,23 @@
-xRhjWk/+QP6WpwzhKCBdaATxiGt9L8aPMa040hNmtPOW0uvV2l4WQAoTf99V6yaoRGmlSMcyOGLzdMQr56vP81Z9pux7yEu9eC0zWvvCX/plvBx85Yu3LQsGdlnK/79d/fIZiAzvXrfwmQKJjWxp1z7MmQUoY7FOqWQpB4XMi38Cmdw9+BX9nNyr6JZKO+DJzIg2/ag2K5wbcZsPA4DzKqHF2bhxWc0QTyUwnOEQW3zUHJoiUEHD2bNcH0tMOye9MymJaa/w46W2Qb0kHbDGPQPMsV3fAj1hadQENoUJgcZNvcbHTNDoOx5T4oKuSS1SfY73i/sHkWQSrR3wTExQxZpOr62w58dsI3mNdkwIzS5FYvq1POd3XYnkTBMHW/B+CtBpla3VRAgI5wgO+mG8csWf57FKZGFH6Vrdb6KFGptwTMIcy7YxvzNX3caYkMuQrykv4EALXrR/RPMpp/Z+4oKwh0oGHhr+9PCA8Td6XpI9kNgQZqJP+7VghcvrDRiT
+Qyuj+pUma1B2JWEGj+gt2fZ0NjDJkhpH06s8yqaLV/ErcbWCq7Oc88HcJ9FI7K7IwOhWXOvgByRp8aRKuhGr9Dxf7d46PTLsKSFPzcP8J7doFaXsiwXPoIqIiZTsYVkWM1gJosAHKZY9hPjD9JDcHrCajwpJSVeLppShOSDpxHqiytRU8g9MRcpUHv5v8+Wq73qsJ9BD8FicBUzHCwvh2Vk9WGpICsaL1P7orUTZ5rhHDICzLvV8QAhPxs5fhYzvxpwXSw+OcF3cnXGUvmBP5uzW+5ZtWcUYwIhAw1PpEjW+H5X3ngpwZ3yeWS8bPlkKbaT+8BIuA2Pe9WVWOwVN4NNLutYnlR72ikER/+TvWP9irFFfQHaKKIqGPdb9iDnw+3czjgFrZ22IDuvxg8zzGOzwwgwycK/d60O3caBY/ttwlqd0A9ofgpA5E6K9ijfFOZn+RQlNHYG3FiYdX/G2VXPQ706QkfMgEJ4Npg0uBipgctQbMkAU4FjgCVr/Gnbn
 {
- "nr": 67,
- "v": "0.67",
- "co": "Naprawiony przycisk ponownego uruchomienia na komputerze.",
+ "nr": 68,
+ "v": "0.68",
+ "co": "Ruchome przeszkody znów zatrzymują owce, a przycisk wstecz na telefonie działa w menu i w biegu.",
  "latki": {
   "65": {
    "android": {
     "u": [
-     "https://raw.githubusercontent.com/KaristonVeluraz/Owce-wydania/main/67/latka_android.pck"
+     "https://raw.githubusercontent.com/KaristonVeluraz/Owce-wydania/main/68/latka_android.pck"
     ],
-    "b": 492608,
-    "sha": "4a28e82131c17432f690df397b40cf0921c2512827ec7765d914ee63fedaa6e9"
+    "b": 579616,
+    "sha": "411a7fb51881240affb230768aefe1ca30fe3aaf7e17684c350f2436b1bf4217"
    },
    "windows": {
     "u": [
-     "https://raw.githubusercontent.com/KaristonVeluraz/Owce-wydania/main/67/latka_windows.pck"
+     "https://raw.githubusercontent.com/KaristonVeluraz/Owce-wydania/main/68/latka_windows.pck"
     ],
-    "b": 492608,
-    "sha": "4a28e82131c17432f690df397b40cf0921c2512827ec7765d914ee63fedaa6e9"
+    "b": 579616,
+    "sha": "411a7fb51881240affb230768aefe1ca30fe3aaf7e17684c350f2436b1bf4217"
    }
   }
  }
